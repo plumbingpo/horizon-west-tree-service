@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://horizonwesttreeservice.com/sitemap.xml
